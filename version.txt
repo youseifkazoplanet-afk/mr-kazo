@@ -1,3 +1,3 @@
-1.3
-https://github.com/youseifkazoplanet-afk/mr-kazo/releases/download/v1.3/MR-KAZO-Setup.exe
-e7eb8f407186b24c606e8a7e03d67521611781b02c4da8dab99ed523fd1cd591
+1.4
+https://github.com/youseifkazoplanet-afk/mr-kazo/releases/download/v1.4/MR-KAZO-Setup.exe
+4b1173943b65462ab713266487ed4227243df1f4e3e06c4e20f8d07aca4af343
